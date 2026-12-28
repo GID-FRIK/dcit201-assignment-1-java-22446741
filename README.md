@@ -108,3 +108,4 @@ I reviewed the code and used the explanations to improve my understanding of the
 This assignment helped me understand and apply the four major principles of Object-Oriented Programming in Java: encapsulation, inheritance, polymorphism and abstraction.
 This repository contains four independently organized Java programs demonstrating the four principles of object-oriented programming.
 Each question includes a test class to demonstrate the functionality of the implemented classes.
+The source files are organized into separate folders so that each question can be compiled and run independently.
