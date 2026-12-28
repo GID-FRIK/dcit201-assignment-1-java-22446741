@@ -1,0 +1,48 @@
+/*
+Name: Doku Terhoe Angelina
+Student ID: 22446741
+Question 4: Abstraction
+*/
+
+public class EmailNotification extends Notification implements Schedulable {
+
+    public EmailNotification(String recipient, String message) {
+        super(recipient, message);
+    }
+
+    // Return notification channel
+    @Override
+    public String getChannel() {
+        return "Email";
+    }
+
+    // Validate email address
+    @Override
+    public boolean isValidRecipient() {
+        String email = getRecipient();
+
+        if (email == null || !email.contains("@")) {
+            return false;
+        }
+
+        int atPosition = email.indexOf("@");
+
+        return email.indexOf(".", atPosition) > atPosition + 1;
+    }
+
+    // Email is free
+    @Override
+    public double getCost() {
+        return 0.00;
+    }
+
+    // Schedule email
+    @Override
+    public String schedule(String dateTime) {
+        if (!isValidRecipient()) {
+            return "Cannot schedule email: Invalid email address.";
+        }
+
+        return "Email scheduled for " + dateTime;
+    }
+}
