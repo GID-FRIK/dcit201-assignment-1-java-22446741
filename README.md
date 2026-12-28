@@ -106,3 +106,4 @@ I reviewed the code and used the explanations to improve my understanding of the
 ## Conclusion
 
 This assignment helped me understand and apply the four major principles of Object-Oriented Programming in Java: encapsulation, inheritance, polymorphism and abstraction.
+This repository contains four independently organized Java programs demonstrating the four principles of object-oriented programming.
